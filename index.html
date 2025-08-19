@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HUNK BRUSH</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      display: grid;
+      place-items: center;
+      height: 100vh;
+      background-color: #000;
+      color: #fff;
+    }
+    .loader {
+      font-size: 1.2rem;
+      opacity: 0.7;
+      animation: blink 1.2s infinite;
+    }
+    @keyframes blink {
+      50% { opacity: 0.3; }
+    }
+  </style>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Yaha pe tera Base44 link hai
+      var url = "https://app--hunk-brush-paint-brush-manager-f60ff844.base44.app";
+      // Auto redirect
+      window.location.replace(url);
+    });
+  </script>
+</head>
+<body>
+  <div class="loader">Loading HUNK BRUSH…</div>
+</body>
+</html>
